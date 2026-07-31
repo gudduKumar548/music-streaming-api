@@ -24,16 +24,23 @@
  
 ## 🧠 Overview
  
-A role-based RESTful API for a music streaming platform where listeners can explore and play songs  
-while artists can manage albums and tracks.
- 
-The project focuses on:
- 
-- User authentication (Signup/Login)
-- Role-based authorization (Artist & Listener)
-- CRUD operations for songs, albums & playlists
-- Token-based secure API access
-- Scalable backend architecture
+## Overview
+
+A backend-focused Spotify-inspired music streaming application built with Node.js, Express.js, and MongoDB. The project provides the core server-side functionality required for managing users, artists, albums, songs, playlists, and music-related operations through RESTful APIs.
+
+## Functionality
+
+* **User Authentication** — User registration and login with secure authentication.
+* **User Management** — Manage user profiles and account-related information.
+* **Music Management** — Add, update, retrieve, and manage songs.
+* **Artist Management** — Create and manage artist information and their associated music.
+* **Album Management** — Organize songs into albums and retrieve album details.
+* **Playlist Management** — Create playlists and manage songs within playlists.
+* **Music Discovery** — Fetch songs, artists, albums, and other music-related data through APIs.
+* **RESTful APIs** — Backend functionality exposed through structured REST API endpoints.
+* **Database Integration** — MongoDB is used for persistent storage of application data.
+* **Scalable Backend Structure** — Organized controllers, routes, models, middleware, and services for maintainable backend development.
+
  
 ---
  
