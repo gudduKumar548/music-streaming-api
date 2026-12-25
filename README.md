@@ -1,4 +1,4 @@
-<h1 align="center">🎧 Spotify Backend API</h1>
+<h1 align="center">🎧 Music Streaming API</h1>
 
 <p align="center">
   <b>A Role-Based RESTful Music Streaming Backend built with Node.js express, MongoDB,JWT & ImageKit cloud storage</b>
@@ -13,10 +13,6 @@
 </p>
 
 ---
-## 🌐 Live Demo
- 
-🚀 **Base URL:** https://spotify-backend-only.onrender.com
- 
 > Test all endpoints using Postman with the above base URL.  
 > ⚠️ Note: First request may take 30-50 seconds due to free tier cold start. Subsequent requests are fast.
  
