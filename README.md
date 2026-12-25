@@ -56,7 +56,7 @@ A backend-focused Spotify-inspired music streaming application built with Node.j
 ## 📂 Project Structure
  
 ```bash
-spotify-Backend-only/
+music-streaming-api/
 │
 ├── src/
 │   ├── models/
